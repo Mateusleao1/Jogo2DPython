@@ -1,18 +1,19 @@
 """
-visao.py - Camada de Visão (View) no padrão MVC, responsável por toda a renderização 2D usando PyOpenGL.
+renderizador.py - Camada de Visão (View) no padrão MVC, responsável por toda a renderização 2D usando PyOpenGL.
 """
 import math
 import pygame
 from OpenGL.GL import *
 from OpenGL.GLU import *
 
-from modelo import (
-    LARGURA_TELA, ALTURA_TELA, EstadoJogo,
+from model.constantes import (
+    LARGURA_TELA, ALTURA_TELA,
     MODELO_JOGADOR_FAIXA,
     MODELO_JOGADOR_FAROL_ESQ, MODELO_JOGADOR_FAROL_DIR,
     MODELO_INIMIGO_GRADE,
 )
-from transformacoes import transformar
+from model.jogo import EstadoJogo
+from utils.transformacoes import transformar
 
 
 class Renderizador:

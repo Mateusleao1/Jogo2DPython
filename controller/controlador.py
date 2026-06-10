@@ -5,12 +5,13 @@ import random
 import math
 import pygame
 
-from modelo import (
+from model.constantes import (
     LARGURA_TELA, ALTURA_TELA,
     PISTA_ESQUERDA, PISTA_DIREITA,
-    EstadoJogo, Inimigo
 )
-from colisao import calcular_aabb, verificar_colisao_aabb, reduzir_aabb
+from model.jogo import EstadoJogo
+from model.entidades import Inimigo
+from utils.colisao import calcular_aabb, verificar_colisao_aabb, reduzir_aabb
 
 
 class Controlador:

@@ -4,9 +4,9 @@ main.py - Ponto de entrada do jogo. Inicializa o Pygame, configura o contexto Op
 import pygame
 from pygame.locals import DOUBLEBUF, OPENGL
 
-from modelo import ModeloJogo, LARGURA_TELA, ALTURA_TELA
-from visao import Renderizador
-from controlador import Controlador
+from model import ModeloJogo, LARGURA_TELA, ALTURA_TELA
+from view import Renderizador
+from controller import Controlador
 
 
 def main():

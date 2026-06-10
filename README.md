@@ -136,13 +136,29 @@ Para evitar que a velocidade do jogo varie em diferentes computadores (rodando m
 ## 📂 Estrutura de Módulos
 
 ```
-ufu/2026-1/comp_grafica/trabalho2/
+trabalho2/
 │
-├── requirements.txt      # Dependências de bibliotecas do projeto (pygame-ce, PyOpenGL)
-├── main.py               # Game loop, inicialização e orquestração do padrão MVC
-├── modelo.py             # Definições das classes de estado (Jogador, Inimigo, Pista, Jogo)
-├── visao.py              # Renderização com PyOpenGL (primitivas, HUD, texturas de texto)
-├── controlador.py        # Processamento de entradas do teclado e física do jogo
-├── transformacoes.py     # Funções matemáticas manuais para Escala, Rotação e Translação
-└── colisao.py            # Funções manuais para cálculo de Bounding Box AABB e interseção
+├── requirements.txt              # Dependências de bibliotecas do projeto (pygame-ce, PyOpenGL)
+├── main.py                       # Game loop, inicialização e orquestração do padrão MVC
+│
+├── model/                        # Camada de Modelo (Model)
+│   ├── __init__.py               # Reexporta classes e constantes públicas do pacote
+│   ├── constantes.py             # Constantes de tela, pista e vértices dos modelos geométricos
+│   ├── entidades.py              # Classes de entidades: Carro, Jogador e Inimigo
+│   ├── pista.py                  # Classe Pista (geometria e animação das faixas)
+│   └── jogo.py                   # Classes EstadoJogo e ModeloJogo (estado global da partida)
+│
+├── view/                         # Camada de Visão (View)
+│   ├── __init__.py               # Reexporta a classe Renderizador
+│   └── renderizador.py           # Renderização com PyOpenGL (primitivas, HUD, texturas de texto)
+│
+├── controller/                   # Camada de Controlador (Controller)
+│   ├── __init__.py               # Reexporta a classe Controlador
+│   └── controlador.py            # Processamento de entradas do teclado e física do jogo
+│
+└── utils/                        # Módulos utilitários
+    ├── __init__.py               # Reexporta funções utilitárias
+    ├── transformacoes.py         # Funções matemáticas manuais para Escala, Rotação e Translação
+    └── colisao.py                # Funções manuais para cálculo de Bounding Box AABB e interseção
 ```
+
