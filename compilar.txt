@@ -1,0 +1,1 @@
+& "C:\Users\caioc\AppData\Local\Programs\Python\Python312\python.exe" main.py
